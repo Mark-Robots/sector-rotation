@@ -6938,5 +6938,255 @@
         "roc52w": 17.9
       }
     ]
+  },
+  {
+    "date": "2026-11-27T22:26:02.763523+00:00",
+    "ranks": [
+      {
+        "ticker": "IBB",
+        "rank": 1,
+        "score": 130.1,
+        "valid": true,
+        "roc52w": 26.6
+      },
+      {
+        "ticker": "EXV7",
+        "rank": 2,
+        "score": 122.8,
+        "valid": true,
+        "roc52w": 25.8
+      },
+      {
+        "ticker": "EXH5",
+        "rank": 3,
+        "score": 122.3,
+        "valid": true,
+        "roc52w": 21.8
+      },
+      {
+        "ticker": "XLP",
+        "rank": 4,
+        "score": 119.8,
+        "valid": true,
+        "roc52w": 20.0
+      },
+      {
+        "ticker": "EXH3",
+        "rank": 5,
+        "score": 117.9,
+        "valid": true,
+        "roc52w": 16.3
+      },
+      {
+        "ticker": "EXV4",
+        "rank": 6,
+        "score": 115.9,
+        "valid": true,
+        "roc52w": 15.1
+      },
+      {
+        "ticker": "EXH8",
+        "rank": 7,
+        "score": 115.9,
+        "valid": true,
+        "roc52w": 18.3
+      },
+      {
+        "ticker": "EXV9",
+        "rank": 8,
+        "score": 112.9,
+        "valid": true,
+        "roc52w": 12.5
+      },
+      {
+        "ticker": "EXH2",
+        "rank": 9,
+        "score": 112.4,
+        "valid": true,
+        "roc52w": 17.5
+      },
+      {
+        "ticker": "XLF",
+        "rank": 10,
+        "score": 112.1,
+        "valid": true,
+        "roc52w": 8.9
+      },
+      {
+        "ticker": "EXH6",
+        "rank": 11,
+        "score": 111.4,
+        "valid": true,
+        "roc52w": 7.0
+      },
+      {
+        "ticker": "EXH9",
+        "rank": 12,
+        "score": 111.0,
+        "valid": true,
+        "roc52w": 21.7
+      },
+      {
+        "ticker": "XRT",
+        "rank": 13,
+        "score": 110.5,
+        "valid": true,
+        "roc52w": 8.5
+      },
+      {
+        "ticker": "XLY",
+        "rank": 14,
+        "score": 106.9,
+        "valid": true,
+        "roc52w": 2.3
+      },
+      {
+        "ticker": "XLB",
+        "rank": 15,
+        "score": 104.8,
+        "valid": false,
+        "roc52w": 18.8
+      },
+      {
+        "ticker": "XLRE",
+        "rank": 16,
+        "score": 102.7,
+        "valid": false,
+        "roc52w": 9.7
+      },
+      {
+        "ticker": "KRE",
+        "rank": 17,
+        "score": 99.3,
+        "valid": true,
+        "roc52w": 14.3
+      },
+      {
+        "ticker": "EXH7",
+        "rank": 18,
+        "score": 78.3,
+        "valid": true,
+        "roc52w": -2.9
+      },
+      {
+        "ticker": "XHB",
+        "rank": 19,
+        "score": 75.9,
+        "valid": false,
+        "roc52w": -2.9
+      },
+      {
+        "ticker": "XLU",
+        "rank": 20,
+        "score": 74.7,
+        "valid": false,
+        "roc52w": -0.7
+      },
+      {
+        "ticker": "EXV8",
+        "rank": 21,
+        "score": 70.4,
+        "valid": false,
+        "roc52w": 2.5
+      },
+      {
+        "ticker": "EXV1",
+        "rank": 22,
+        "score": 69.0,
+        "valid": true,
+        "roc52w": 21.3
+      },
+      {
+        "ticker": "XLC",
+        "rank": 23,
+        "score": 62.1,
+        "valid": false,
+        "roc52w": -5.7
+      },
+      {
+        "ticker": "ITA",
+        "rank": 24,
+        "score": 62.0,
+        "valid": false,
+        "roc52w": 3.2
+      },
+      {
+        "ticker": "XLI",
+        "rank": 25,
+        "score": 61.8,
+        "valid": false,
+        "roc52w": 9.0
+      },
+      {
+        "ticker": "EXV5",
+        "rank": 26,
+        "score": 59.5,
+        "valid": false,
+        "roc52w": -14.3
+      },
+      {
+        "ticker": "XLV",
+        "rank": 27,
+        "score": 58.7,
+        "valid": false,
+        "roc52w": 18.8
+      },
+      {
+        "ticker": "EXH4",
+        "rank": 28,
+        "score": 55.2,
+        "valid": true,
+        "roc52w": 8.2
+      },
+      {
+        "ticker": "XLE",
+        "rank": 29,
+        "score": 50.4,
+        "valid": false,
+        "roc52w": 40.3
+      },
+      {
+        "ticker": "EXH1",
+        "rank": 30,
+        "score": 46.0,
+        "valid": false,
+        "roc52w": 35.6
+      },
+      {
+        "ticker": "XLK",
+        "rank": 31,
+        "score": 6.5,
+        "valid": false,
+        "roc52w": 12.5
+      },
+      {
+        "ticker": "EXV3",
+        "rank": 32,
+        "score": 4.6,
+        "valid": false,
+        "roc52w": 13.1
+      },
+      {
+        "ticker": "SOXX",
+        "rank": 33,
+        "score": 1.9,
+        "valid": false,
+        "roc52w": 36.0
+      },
+      {
+        "ticker": "EXV2",
+        "rank": 34,
+        "score": -0.5,
+        "valid": false,
+        "roc52w": 12.2
+      },
+      {
+        "ticker": "EXV6",
+        "rank": 35,
+        "score": -9.0,
+        "valid": false,
+        "roc52w": 16.6
+      }
+    ]
   }
 ]
