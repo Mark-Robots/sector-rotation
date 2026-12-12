@@ -2484,5 +2484,83 @@
     "perf_from_entry": null
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "updated_at": "2026-12-12T06:51:47.891671+00:00",
+  "valid_sectors": [
+   {
+    "ticker": "IBB",
+    "name": "Biotech",
+    "region": "USA",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "XLP",
+    "name": "Consumi essenziali",
+    "region": "USA",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXV9",
+    "name": "Viaggi & Tempo libero",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH3",
+    "name": "Servizi finanziari",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXV4",
+    "name": "Sanità",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   }
+  ],
+  "picks": [
+   {
+    "ticker": "MRNA",
+    "sector": "Biotech",
+    "region": "USA",
+    "entry_date": "2025-12-05",
+    "perf_from_entry": 748.8
+   },
+   {
+    "ticker": "PG",
+    "sector": "Consumi essenziali",
+    "region": "USA",
+    "entry_date": "2026-10-09",
+    "perf_from_entry": 15.2
+   },
+   {
+    "ticker": "IG.MI",
+    "sector": "Viaggi & Tempo libero",
+    "region": "EU",
+    "entry_date": null,
+    "perf_from_entry": null
+   },
+   {
+    "ticker": "AZM.MI",
+    "sector": "Servizi finanziari",
+    "region": "EU",
+    "entry_date": null,
+    "perf_from_entry": null
+   },
+   {
+    "ticker": "GVS.MI",
+    "sector": "Sanità",
+    "region": "EU",
+    "entry_date": "2026-04-17",
+    "perf_from_entry": NaN
+   }
+  ]
  }
 ]
