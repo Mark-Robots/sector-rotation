@@ -2562,5 +2562,83 @@
     "perf_from_entry": NaN
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T18:31:41.784364+00:00",
+  "valid_sectors": [
+   {
+    "ticker": "IBB",
+    "name": "Biotech",
+    "region": "USA",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXV9",
+    "name": "Viaggi & Tempo libero",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH6",
+    "name": "Beni personali",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH9",
+    "name": "Utility",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXV3",
+    "name": "Tecnologia",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "1"
+   }
+  ],
+  "picks": [
+   {
+    "ticker": "MRNA",
+    "sector": "Biotech",
+    "region": "USA",
+    "entry_date": "2025-12-05",
+    "perf_from_entry": 787.3
+   },
+   {
+    "ticker": "IG.MI",
+    "sector": "Viaggi & Tempo libero",
+    "region": "EU",
+    "entry_date": null,
+    "perf_from_entry": null
+   },
+   {
+    "ticker": "FCT.MI",
+    "sector": "Beni personali",
+    "region": "EU",
+    "entry_date": "2026-11-27",
+    "perf_from_entry": 13.8
+   },
+   {
+    "ticker": "ENEL.MI",
+    "sector": "Utility",
+    "region": "EU",
+    "entry_date": "2026-11-27",
+    "perf_from_entry": 1.9
+   },
+   {
+    "ticker": "REY.MI",
+    "sector": "Tecnologia",
+    "region": "EU",
+    "entry_date": "2026-07-17",
+    "perf_from_entry": 46.8
+   }
+  ]
  }
 ]
