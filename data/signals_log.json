@@ -2718,5 +2718,83 @@
     "perf_from_entry": 7.9
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "updated_at": "2027-01-01T21:05:36.038424+00:00",
+  "valid_sectors": [
+   {
+    "ticker": "EXH5",
+    "name": "Assicurazioni",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH6",
+    "name": "Beni personali",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXV9",
+    "name": "Viaggi & Tempo libero",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH1",
+    "name": "Energia",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   },
+   {
+    "ticker": "EXH2",
+    "name": "Retail",
+    "region": "EU",
+    "state": "Leader",
+    "stage": "2"
+   }
+  ],
+  "picks": [
+   {
+    "ticker": "UNI.MI",
+    "sector": "Assicurazioni",
+    "region": "EU",
+    "entry_date": "2026-12-18",
+    "perf_from_entry": 7.5
+   },
+   {
+    "ticker": "FCT.MI",
+    "sector": "Beni personali",
+    "region": "EU",
+    "entry_date": "2026-11-27",
+    "perf_from_entry": 18.5
+   },
+   {
+    "ticker": "IG.MI",
+    "sector": "Viaggi & Tempo libero",
+    "region": "EU",
+    "entry_date": "2026-12-23",
+    "perf_from_entry": -0.0
+   },
+   {
+    "ticker": "SPM.MI",
+    "sector": "Energia",
+    "region": "EU",
+    "entry_date": "2026-11-27",
+    "perf_from_entry": 20.0
+   },
+   {
+    "ticker": "OVS.MI",
+    "sector": "Retail",
+    "region": "EU",
+    "entry_date": null,
+    "perf_from_entry": null
+   }
+  ]
  }
 ]
